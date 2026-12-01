@@ -22,7 +22,7 @@ Atuo com programação e desenvolvimento de projetos, explorando diferentes tecn
   <a href="https://www.instagram.com/vnii_8">
     <img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=8AB4F8" />
   </a>
-  <a href="mailto:viniciusmoraesgoncalves.vgan@gmail.com">
+  <a href="mailto:contatovniidev@gmail.com">
     <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=8AB4F8" />
   </a>
 </p>
